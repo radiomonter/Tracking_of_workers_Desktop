@@ -1,0 +1,46 @@
+# Gradle & Kotlin
+.gradle/
+.kotlin/
+build/
+build-out/
+bin/
+out/
+*.class
+*.jar
+*.exe
+*.msi
+*.log
+hs_err_pid*
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Local data, backups, and personal spreadsheets (NEVER commit)
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.xlsx
+*.xls
+*.zip
+snapshots/
+dreamhaus_backup*.json
+
+# Google OAuth secrets & tokens (NEVER commit)
+credentials.json
+client_secret*.json
+google_tokens/
+token*.json
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Misc local notes
+Текстовый документ.txt
